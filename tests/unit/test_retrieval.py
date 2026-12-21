@@ -1,7 +1,8 @@
 """Unit tests for retrieval."""
 
-from fixguide.core.retrieval import HybridRetriever
 from fixguide.models.domain import ProductCategory
+
+from fixguide.core.retrieval import HybridRetriever
 
 
 def test_retriever_initialization() -> None:
