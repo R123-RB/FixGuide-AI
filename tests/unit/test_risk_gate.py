@@ -1,8 +1,7 @@
 """Unit tests for risk gate."""
 
-from fixguide.models.domain import RiskLevel
-
 from fixguide.core.risk import RiskGate
+from fixguide.models.domain import RiskLevel
 
 
 def test_risk_gate_initialization() -> None:
