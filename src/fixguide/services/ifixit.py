@@ -82,9 +82,7 @@ class IFixitService:
 
         return None
 
-    async def get_step_images(
-        self, device_or_query: str, step_number: int
-    ) -> list[str]:
+    async def get_step_images(self, device_or_query: str, step_number: int) -> list[str]:
         """Get reference images for a specific repair step from an iFixit guide."""
         guide_id = await self.search_guide(device_or_query)
         if not guide_id:

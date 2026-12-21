@@ -1,10 +1,10 @@
 """Integration tests for graph flow."""
 
 import pytest
-
-from fixguide.graph.builder import graph
 from fixguide.models.domain import ProductCategory, RiskLevel
 from fixguide.models.state import GraphState
+
+from fixguide.graph.builder import graph
 
 
 @pytest.mark.asyncio

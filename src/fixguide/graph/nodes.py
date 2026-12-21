@@ -73,7 +73,7 @@ async def generate_node(state: GraphState) -> GraphState:
                 "Verify joystick analog stick moves smoothly in all directions",
                 "Ensure all casing clips and screws are tight and secure",
                 "Power on controller and verify LED indicator lights up",
-                "Connect to console/PC and test stick calibration in gamepad tester"
+                "Connect to console/PC and test stick calibration in gamepad tester",
             ]
         state.final_checklist = checklist
         state.next_action = "reassembly"

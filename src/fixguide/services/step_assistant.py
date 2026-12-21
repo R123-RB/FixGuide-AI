@@ -64,10 +64,13 @@ class StepAssistantService:
             logger.warning(f"Could not load state snapshot for session {session_id}: {e}")
 
         # Build context string from top chunks
-        context_text = "\n".join(
-            f"[{c.get('chunk_id', i)}]: {c.get('text', '')}"
-            for i, c in enumerate(context_chunks[:3], 1)
-        ) or "No additional manual chunks available."
+        context_text = (
+            "\n".join(
+                f"[{c.get('chunk_id', i)}]: {c.get('text', '')}"
+                for i, c in enumerate(context_chunks[:3], 1)
+            )
+            or "No additional manual chunks available."
+        )
 
         prompt = render_prompt(
             "step_qa",
